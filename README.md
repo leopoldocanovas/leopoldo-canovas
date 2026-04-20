@@ -1,20 +1,3 @@
-# leopoldo-canovas
-¡Excelente perfil, Leopoldo! Tienes una trayectoria muy sólida que combina una mentalidad analítica/técnica con una visión estratégica de negocios muy fuerte. Esa combinación es precisamente lo que empresas como ElevenLabs buscan en líderes operativos.
-
-Aquí tienes una propuesta para tu `README.md`. He estructurado el contenido para resaltar tu capacidad de "traducir" tecnología a valor de negocio, que es tu mayor activo para este puesto de *General Manager*.
-
----
-
-### Cómo configurar tu perfil:
-1. Ve a [GitHub.com](https://github.com/).
-2. Crea un nuevo repositorio con **exactamente** el mismo nombre que tu nombre de usuario (ejemplo: si tu usuario es `leopoldo-canovas`, el repo debe llamarse `leopoldo-canovas`).
-3. Asegúrate de marcar la opción **"Add a README file"**.
-4. Haz clic en el icono del lápiz (editar) y pega el siguiente texto.
-
----
-
-### Copia y pega este contenido:
-
 # ¡Hola! Soy Leopoldo Cánovas
 
 [cite_start]Soy un **Digital GTM Program Manager** apasionado por la intersección entre la estrategia de negocio y la escalabilidad operativa[cite: 4, 5]. [cite_start]Actualmente, estoy expandiendo mi visión estratégica cursando un Executive MBA en IESE Business School[cite: 6].
@@ -49,12 +32,7 @@ Aquí tienes una propuesta para tu `README.md`. He estructurado el contenido par
 ### 📬 Conectemos
 Estoy siempre interesado en discutir sobre estrategia digital, Inteligencia Artificial y cómo la tecnología puede escalar el impacto humano.
 
-* **LinkedIn:** [Incluye aquí el link a tu perfil]
+* **LinkedIn:** [[Incluye aquí el link a tu perfil]](https://www.linkedin.com/in/leopoldo-canovas/)
 * [cite_start]**Email:** leopoldocanovas@gmail.com [cite: 3]
 
----
 
-### ¿Es este el enfoque que buscabas?
-Este perfil le dice a ElevenLabs: "Entiendo cómo construir y lanzar productos (técnico), entiendo la estrategia detrás del negocio (MBA/GTM) y puedo manejar la escala global".
-
-**Una última sugerencia:** Asegúrate de que el enlace que incluyas en GitHub lleve a un LinkedIn que esté igual de actualizado que el CV que me enviaste. ¡Mucha suerte con esa postulación!
